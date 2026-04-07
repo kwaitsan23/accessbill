@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">AccessBill</string>
+    <string name="accessibility_service_description">AccessBill 無障礙服務，用於監聽系統通知並記錄帳單資訊。</string>
+    <string name="notification_channel_id">accessibility_reminder</string>
+    <string name="notification_channel_name">無障礙服務提醒</string>
+    <string name="notification_channel_description">提醒啟用無障礙服務</string>
+    <string name="notification_title">無障礙服務未啟用</string>
+    <string name="notification_text">請啟用無障礙服務以使用 AccessBill 完整功能</string>
+    <string name="notification_action">前往設定</string>
+</resources>
